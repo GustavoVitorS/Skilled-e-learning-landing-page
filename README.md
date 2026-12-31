@@ -1,17 +1,56 @@
-# Skilled-e-learning-landing-page-BR reponsive challange
-## Welcome! 👋 
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues.🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![image](https://user-images.githubusercontent.com/94203956/191794455-832da96d-9ac0-4a02-937b-27796e2b8d43.png)
-![image](https://user-images.githubusercontent.com/94203956/191794561-3fbb6d9d-34a9-47ab-ace9-5fea5b9bb911.png)
-![image](https://user-images.githubusercontent.com/94203956/191794679-a1a72f86-5391-4c35-8cb5-c89ffa29259a.png)
-![image](https://user-images.githubusercontent.com/94203956/191794876-8212bc32-4427-4830-b62d-873306327072.png)
-![image](https://user-images.githubusercontent.com/94203956/191794960-1318de87-510d-482a-8e60-c749f988aa06.png)📱
+<h1 align="center">Skilled E-learning Landing Page — PT-BR</h1>
 
-![image](https://user-images.githubusercontent.com/94203956/191795212-828362e2-7575-4e18-9509-0db688dc2a3e.png)
-![image](https://user-images.githubusercontent.com/94203956/191795311-f2fa292b-f598-4ce8-afbe-ddfeda4eaa40.png)
-![image](https://user-images.githubusercontent.com/94203956/191795392-27572f69-72ac-4aca-a247-6d674c51e1cc.png)🖥️
+<p align="center"><strong>A course landing page with an illustrated introduction and a responsive catalog.</strong></p>
 
-## ⚠️ Note: "Skilled", "Members", "Course hours", were not translated as they are layout images. And "Design","e-learning" it wasn't translated because it would be weird
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese.💪
+<p align="center">
+  <a href="https://gustavovitors.github.io/Skilled-e-learning-landing-page/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Skilled-e-learning-landing-page">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/skilled-elearning-landing-page-S1ObDrZ8q">Frontend Mentor Challenge</a>
+</p>
+
+[![Skilled E-learning Landing Page in Brazilian Portuguese on desktop and mobile](docs/skilled-e-learning-landing-page-showcase.png)](https://gustavovitors.github.io/Skilled-e-learning-landing-page/)
+
+## Overview
+
+Skilled introduces its course platform with a learner portrait and course statistics. A highlighted tile introduces the course cards below.
+
+## Features
+
+- Scroll through the subject icons, course summaries and calls to action.
+- Compare the desktop grid with the stacked course cards on a phone.
+
+## Built With
+
+**HTML** · **CSS** · **SCSS**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Skilled-e-learning-landing-page/) · [View the source on GitHub](https://github.com/GustavoVitorS/Skilled-e-learning-landing-page)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `css/style.css` | Stylesheet loaded by the page |
+| `scss/style.scss` | Sass entry point |
+| `assets/` | Visual assets |
+| `docs/skilled-e-learning-landing-page-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Skilled-e-learning-landing-page.git
+cd Skilled-e-learning-landing-page
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled.
+
+To change the styling, edit `scss/style.scss` or its imports and compile the result to `css/style.css` with Sass.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/skilled-elearning-landing-page-S1ObDrZ8q).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-21)
